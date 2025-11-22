@@ -1,0 +1,19 @@
+{% extends 'core/base.html' %}
+{% block title %}Annotations{% endblock %}
+{% block content %}
+  <h1>Authors (average rating)</h1>
+  <table>
+    <tr><th>Author</th><th>Avg Rating</th></tr>
+    {% for a in authors %}
+      <tr><td>{{ a.name }}</td><td>{{ a.avg_rating|default:'-' }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>Books (review counts)</h2>
+  <table>
+    <tr><th>Book</th><th>Reviews</th></tr>
+    {% for b in books %}
+      <tr><td>{{ b.title }}</td><td>{{ b.review_count }}</td></tr>
+    {% endfor %}
+  </table>
+{% endblock %}

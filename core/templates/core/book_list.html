@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+{% block title %}Books{% endblock %}
+{% block content %}
+  <h1>Books</h1>
+  <ul>
+    {% for book in books %}
+      <li>
+        {{ book.title }} — {{ book.author.name }} ({{ book.reviews.count }} reviews)
+      </li>
+    {% empty %}
+      <li>No books</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

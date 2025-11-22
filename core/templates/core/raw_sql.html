@@ -1,0 +1,12 @@
+{% extends 'core/base.html' %}
+{% block title %}Raw SQL{% endblock %}
+{% block content %}
+  <h1>Authors with books having more than {{ threshold }} reviews</h1>
+  <ul>
+  {% for id, name in rows %}
+    <li>{{ name }} (id={{ id }})</li>
+  {% empty %}
+    <li>No authors found</li>
+  {% endfor %}
+  </ul>
+{% endblock %}

@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>{% block title %}Core{% endblock %}</title>
+  </head>
+  <body>
+    <nav>
+      <a href="{% url 'core:login' %}">Login</a> |
+      <a href="{% url 'core:book_list' %}">Books</a> |
+      <a href="{% url 'core:compare_queries' %}">Compare</a> |
+      <a href="{% url 'core:annotations' %}">Annotations</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+  </body>
+</html>

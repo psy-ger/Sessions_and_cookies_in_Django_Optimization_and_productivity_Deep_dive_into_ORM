@@ -1,0 +1,10 @@
+{% extends 'core/base.html' %}
+{% block title %}Greeting{% endblock %}
+{% block content %}
+  <h1>Привіт, {{ name }}!</h1>
+  <p>Вам {{ age }} років.</p>
+  <form action="{% url 'core:logout' %}" method="post">
+    {% csrf_token %}
+    <button type="submit">Вийти</button>
+  </form>
+{% endblock %}

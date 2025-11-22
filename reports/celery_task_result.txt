@@ -1,0 +1,4 @@
+Task id: 73c13ecb-0ca5-415b-b48b-5b7b449e80bd
+[Sat Nov 22 20:38:59 2025] State: PENDING
+Final state: FAILURE
+Result: [Errno 2] No such file or directory

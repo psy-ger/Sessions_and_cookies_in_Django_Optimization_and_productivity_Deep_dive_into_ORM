@@ -1,0 +1,7 @@
+{% extends 'core/base.html' %}
+{% block title %}Query Comparison{% endblock %}
+{% block content %}
+  <h1>Query Performance</h1>
+  <p>Unoptimized: {{ raw_time }}s ({{ raw_count }} items)</p>
+  <p>Optimized: {{ opt_time }}s ({{ opt_count }} items)</p>
+{% endblock %}
